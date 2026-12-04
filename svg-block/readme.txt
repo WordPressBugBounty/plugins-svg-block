@@ -1,10 +1,10 @@
 === SVG Block ===
 Contributors:      Mr2P
 Tags:              block, SVG, image, icon, button
-Requires PHP:      7.1
-Requires at least: 6.5
-Tested up to:      7.1
-Stable tag:        1.2.4
+Requires PHP:      8.0
+Requires at least: 6.9
+Tested up to:      7.2
+Stable tag:        1.3.0
 License:           GPL-3.0
 License URI:       https://www.gnu.org/licenses/gpl-3.0.html
 Donate link:       https://boldblocks.net?utm_source=wp.org&utm_campaign=readme&utm_medium=link&utm_content=SVG+Block+Donate
@@ -100,6 +100,24 @@ Anyone can use this plugin.
 7. Block's placeholder
 
 == Changelog ==
+
+= 1.3.0 =
+*Release Date - 03 December 2026*
+
+* Added - The settings of the button are available when the block has no link
+* Fixed - The setting of the aspect ratio of the block is reset with its attribute
+* Fixed - The elements of the SVG have an unique id in the editor
+* Fixed - The ARIA references of the SVG point to its elements
+* Fixed - The endpoint of the icon library returns a response instead of sending it
+* Fixed - The breakpoints of the plugin are sanitized
+* Fixed - The upload of an SVG image is rejected when it cannot be sanitized
+* Fixed - The markup of the SVG is sanitized before it is parsed into a DOM node
+* Improved - The deprecated formats of the block are covered
+* Security - The title and the description of the SVG are not parsed as markup
+* Security - The sanitizer of the SVG is updated to the version 1.1.1
+* Updated - The runtime dependencies are shipped with the plugin
+* Updated - Required PHP 8.0
+* Updated - Required WordPress 6.9
 
 = 1.2.4 =
 *Release Date - 07 May 2026*
